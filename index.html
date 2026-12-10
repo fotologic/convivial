@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Convivial</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Games for looking at photographs together. Deal a game, print the cards, build a deck.">
+<meta name="description" content="Games for looking at photographs, together. Deal a game, print the cards, build a deck.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Convivial">
-<meta property="og:description" content="Games for looking at photographs together.">
+<meta property="og:description" content="Games for looking at photographs, together.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fotologic.github.io/convivial/">
 <meta property="og:image" content="https://fotologic.github.io/convivial/og-image.png">
@@ -85,7 +85,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap
 
 /* Home */
 .hero { display: grid; gap: 28px; grid-template-columns: 1fr; padding-block: 16px 8px; }
-.hero h1 { font-size: clamp(36px, 5.2vw, 64px); }
+.hero h1 { font-size: clamp(34px, 4.8vw, 58px); }
 .hero p.lede { font-size: clamp(18px, 2vw, 22px); max-width: 34ch; margin: 14px 0 0; color: var(--muted); }
 .dealer { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: grid; gap: 18px; align-content: start; min-width: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -430,7 +430,7 @@ html.playful .fan span { border-top: 9px solid var(--c); }
   function home() {
     return '' +
       '<section class="hero">' + fanHTML() +
-        '<div><h1>Games for looking at photographs together</h1>' +
+        '<div><h1>Games for looking at photographs, together</h1>' +
         '<p class="lede">Deal a game for each table. All you need is a pile of photographs and some people to play with.</p></div>' +
         '<div class="dealer">' +
           '<span class="label" id="sizeLabel">How many at your table?</span>' + chipsHTML() +
@@ -608,7 +608,7 @@ html.playful .fan span { border-top: 9px solid var(--c); }
   }
 
   function about() {
-    return '<div class="pagehead"><h1>About Convivial</h1><p>Games for looking at photographs together.</p></div>' +
+    return '<div class="pagehead"><h1>About Convivial</h1><p>Games for looking at photographs, together.</p></div>' +
       '<div class="prose">' +
         '<h2>What this is</h2>' +
         '<p>Convivial is a set of games played with a pile of printed photographs and a few people round a table. They suit people who have never thought of themselves as photographers as well as those who have. This site deals the games, prints the cards, and explains how to set up a session.</p>' +
