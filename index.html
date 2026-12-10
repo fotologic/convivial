@@ -210,15 +210,15 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap
 .tgrid > div { border-right: 1px dashed #999; border-bottom: 1px dashed #999; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0.6em; }
 .tgrid.words { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .tgrid.words > div { font-family: var(--display); font-size: 1.3em; min-height: 3.2em; overflow: hidden; }
-/* Keyhole windows: two cards to a sheet, each half an A4 page, big enough to cover a 6 x 4 print */
+/* Keyhole windows: two cards to a sheet, each half an A4 page (A5), big enough to cover a 6 x 4 print. One cut down the middle; the paper edge is the card edge. */
 .pcard.quarters { padding: 0; }
-.quartergrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; border: 1px dashed #999; }
+.quartergrid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
 .quartergrid > div { border-right: 1px dashed #999; border-bottom: 1px dashed #999; position: relative; display: flex; align-items: center; justify-content: center; }
 .quartergrid > div:nth-child(2n) { border-right: 0; }
 .quartergrid > div { border-bottom: 0; }
 .quartergrid > div::before { content: ""; width: 17%; aspect-ratio: 1; border: 1.5px solid #1A1A1A; }
 .quartergrid span { position: absolute; left: 6%; bottom: 7%; font-size: 0.85em; color: #777; letter-spacing: 0.04em; }
-@media print { .quartergrid > div::before { width: 24mm; } .pcard.quarters { padding: 0; } }
+@media print { .quartergrid > div::before { width: 24mm; } .pcard.quarters { padding: 0; width: 297mm; max-width: none; height: 210mm; } }
 
 /* Playful colours: each game has its own colour (switch in the footer) */
 html.playful .gamecard.hasg { border-top: 0.55em solid var(--g); }
