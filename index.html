@@ -501,7 +501,7 @@ html.playful .fan span { border-top: 9px solid var(--c); }
         '<span class="i">' + esc(g.intro) + '</span></a></li>';
     }
     var sorted = GAMES.slice().sort(function (a, b) { return a.title.replace(/^The /, '').localeCompare(b.title.replace(/^The /, '')); });
-    return '<div class="pagehead"><h1>All the games</h1><p>' + GAMES.length + ' games, A to Z. The number of players is shown beside each one.</p></div>' +
+    return '<div class="pagehead"><h1>All the games</h1><p>' + GAMES.length + ' games, A to Z' + (OPENING && CLOSING ? ', with one to begin and one to finish' : '') + '. The number of players is shown beside each one.</p></div>' +
       (OPENING ? '<div class="pagehead"><span class="label">To begin</span></div><ul class="gamelist" style="margin-bottom:44px">' + row(OPENING) + '</ul>' : '') +
       '<ul class="gamelist">' + sorted.map(row).join('') + '</ul>' +
       (CLOSING ? '<div class="pagehead" style="margin-top:44px"><span class="label">To finish</span></div><ul class="gamelist">' + row(CLOSING) + '</ul>' : '');
