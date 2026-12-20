@@ -137,5 +137,22 @@ window.CONVIVIAL_TITLES = [
   "After she left",
   "Pigeons",
   "The dry cage",
-  "Imagine a fire"
+  "Imagine a fire",
+  "Some of the wrong words",
+  "Thirty seconds",
+  "Whisperings",
+  "Hardscrabble",
+  "Drowning out",
+  "The good-bye",
+  "Duchamp’s last game",
+  "Above the television",
+  "No place for me",
+  "DNA",
+  "A decent joke",
+  "Colossus",
+  "Deflecting",
+  "Luggage",
+  "Not solving but moving",
+  "Zips",
+  "Breaking and entering"
 ];
