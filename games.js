@@ -74,7 +74,7 @@ window.CONVIVIAL_GAMES = [
       "First, choose your space. A tabletop makes a small world you can all see at once. The floor makes a big world you can walk around.",
       "Place one picture to begin. This is the middle of your world. It means \"here.\"",
       "Take turns. Each new picture must be placed next to, or near, a picture that is already down.",
-      "You decide what each picture means as you place it. It can be a place, or a view, or a feeling, or a sign. It can be near or far. There are no wrong meanings.",
+      "You decide what each picture means as you place it. It can be a location, or a view, or a feeling, or a sign. It can be near or far. There are no wrong meanings.",
       "Before you place a picture, look at what the others have put down, and let yours answer theirs. You are all building one world, so work it out together as you go.",
       "Do not decide the size at the start. Let the world show you what it is. It might turn out to be a few rooms, a town, or a whole planet.",
       "The finished world is not really the point. The talking and deciding you do while building it is the game. When you are done, look at it, take a photo of it if you like, and let it go."
