@@ -24,7 +24,7 @@ window.CONVIVIAL_GAMES = [
     "need": "a pile of photographs, and at least four players (one keeper of the secret, and three or more others).",
     "steps": [
       "One player is the Keeper. The Keeper thinks of a secret rule about what makes a picture fit. They would need to have a good understanding of the pictures in the pile. For example, \"someone is looking at something,\" or \"there are no people in it.\" The Keeper tells no one.",
-      "To start you off, the Keeper lays down one picture that fits (the “Yes” column) and one that does not (the “No” column).",
+      "To start you off, the Keeper places two pictures on the table: one that fits (the “Yes” column) and one that does not (the “No” column).",
       "The other players take turns to draw an image. The Keeper gives a thumbs up if it fits the secret rule, or a thumbs down if it does not. Images are placed in the correct column.",
       "Watch the two columns grow. Choose a picture to test an idea about what the rule might be.",
       "Important: Don’t guess the rule out loud. The Keeper never tells you and it stays a secret.",
@@ -72,7 +72,7 @@ window.CONVIVIAL_GAMES = [
     "need": "a pile of photographs, a group of players, and a space to build on (a tabletop for a small world, the floor for a big one).",
     "steps": [
       "First, choose your space. A tabletop makes a small world you can all see at once. The floor makes a big world you can walk around.",
-      "Lay down one picture to begin. This is the middle of your world. It means \"here.\"",
+      "Place one picture to begin. This is the middle of your world. It means \"here.\"",
       "Take turns. Each new picture must be placed next to, or near, a picture that is already down.",
       "You decide what each picture means as you place it. It can be a place, or a view, or a feeling, or a sign. It can be near or far. There are no wrong meanings.",
       "Before you place a picture, look at what the others have put down, and let yours answer theirs. You are all building one world, so work it out together as you go.",
@@ -171,14 +171,14 @@ window.CONVIVIAL_GAMES = [
     "id": "keyhole",
     "title": "Keyhole",
     "intro": "Each player finds a small world inside a big picture, and frames it with a tiny window. Then everyone looks through all the windows before the pictures are revealed.",
-    "need": "a pile of photographs, and a small card for each player with a square hole cut in it, about the size of a thumbnail.",
+    "need": "about five photographs for each player, and one small card each with a square hole cut in it, about the size of a thumbnail.",
     "steps": [
-      "Each player takes a card with a window in it.",
-      "Look through the pile. Move your window slowly over the pictures, as if you were looking through a keyhole. Search for the most interesting small part you can find: a hand, a patch of light, a crack in a wall, a face in the background.",
-      "When you’ve found it, lay the picture on the table with your card on top, so that only your small part shows through the window.",
-      "When everyone has placed their card, walk round the table together in silence. Look only through the windows. Then, all at the same time, lift the cards. See how much was around each small thing. Did anyone choose a part you would never have noticed?"
+      "Scatter the pictures face up across the table, where everyone can reach them. Each player takes a card with a window in it.",
+      "Move your window slowly over the pictures, as if you were looking through a keyhole. Try several pictures before you choose one. Search for the most interesting small part you can find: a hand, a patch of light, a crack in a wall, a face in the background.",
+      "When you’ve found it, place the picture on the table with your card on top, so that only your small part shows through the window.",
+      "When everyone has placed their card, clear away the pictures nobody chose. Walk round the table together in silence. Look only through the windows. Then, all at the same time, lift the cards. See how much was around each small thing. Did anyone choose a part you would never have noticed?"
     ],
-    "tip": "You can play it the other way round. One player shows a detail through their window, and everyone else tries to find the picture it belongs to in a spread laid out on the table.",
+    "tip": "You can play it the other way round. One player shows a detail through their window, and everyone else tries to find the whole picture on the table.",
     "players": {
       "min": 2,
       "max": 0,
@@ -195,9 +195,9 @@ window.CONVIVIAL_GAMES = [
     "id": "soundtrack",
     "title": "Soundtrack",
     "intro": "Make the sound of a picture. The others find which one it is.",
-    "need": "six to eight photographs laid face up in the middle, and a group of players.",
+    "need": "six to eight photographs placed face up in the middle, and a group of players.",
     "steps": [
-      "Lay out the pictures face up where everyone can see them.",
+      "Place the pictures face up where everyone can see them.",
       "Take turns. Secretly choose one of the pictures. Try not to stare at it, or you will give it away.",
       "Make the sound of your picture. Hum, tap, whistle, breathe, rustle, stamp. No words.",
       "Everyone else points at the picture they think you chose, all at the same moment.",
@@ -245,9 +245,9 @@ window.CONVIVIAL_GAMES = [
     "id": "stand-in",
     "title": "Stand In",
     "intro": "Use your body to become a picture. The others find which one you are.",
-    "need": "six to eight photographs, laid face up, and a little space to move.",
+    "need": "six to eight photographs, placed face up, and a little space to move.",
     "steps": [
-      "Lay out the pictures face up where everyone can see them.",
+      "Place the pictures face up where everyone can see them.",
       "Take turns. Secretly choose a picture and make a shape with your body of something in it. Use as much or as little of your body as you like.",
       "Hold still, like a photograph.",
       "Everyone else points at the picture they think you are referencing with your pose.",
@@ -294,10 +294,10 @@ window.CONVIVIAL_GAMES = [
   {
     "id": "the-grid",
     "title": "The Grid",
-    "intro": "Together you lay out nine pictures in a square, three by three. Every picture must connect to every picture it touches.",
+    "intro": "Together you place nine pictures in a square, three by three. Every picture must connect to every picture it touches.",
     "need": "a pile of photographs, a table, and a small group of players. You can also play on your own.",
     "steps": [
-      "Lay down one picture to start the grid. It can go anywhere in the square.",
+      "Place one picture to start the grid. It can go anywhere in the square.",
       "Take turns to add a picture next to one that is already down. Pictures touch along their sides, never at the corners.",
       "Each new picture must connect to every picture it touches. The connection can be anything you can see: a colour, a shape, a line that carries on across the edge, the same kind of picture, the same light.",
       "A corner picture touches two others, an edge picture touches three, and the middle picture touches four. The middle is the hardest place to fill, so you may want to leave it until last.",
@@ -323,7 +323,7 @@ window.CONVIVIAL_GAMES = [
     "steps": [
       "Take the middle picture out of the grid and put it face down to one side.",
       "Everyone looks through the pile for a picture that could fill the empty space. It has to connect to all four pictures around it.",
-      "Lay your possible pictures face up beside the grid.",
+      "Place your possible pictures face up beside the grid.",
       "Try each one in the middle, one at a time. Look at all four joins each time.",
       "Decide together which one stays.",
       "Now turn over the picture that was there before. Is it still the best one?"
@@ -370,11 +370,11 @@ window.CONVIVIAL_GAMES = [
     "need": "twenty photographs and two players.",
     "steps": [
       "Deal ten pictures each. Hold them so that you can see them and your partner can't.",
-      "Player one lays down a picture.",
+      "Player one places a picture on the table.",
       "Player two looks through their pictures for one to pair with it, and places it beside the first. Player two chooses which side it goes on, left or right.",
       "Look at the pair together. Try swapping the two pictures over before you decide. A pair can change a lot when the pictures change places.",
       "Does it work? You both have to agree. If you do, the pair stays on the table. If not, player two can try another picture, or pass.",
-      "Now swap roles. Player two lays down a picture and player one tries to make the pair.",
+      "Now swap roles. Player two places a picture on the table and player one tries to make the pair.",
       "The game ends when neither player can make a pair the other accepts. Then look along the row of pairs you have made."
     ],
     "tip": "What makes a pair \"work\" is up to you. Deciding it together is the game. With three players, the third decides whether a pair works when the other two can’t agree.",
@@ -394,7 +394,7 @@ window.CONVIVIAL_GAMES = [
     "intro": "Twelve pictures become five. Take turns to decide what goes.",
     "need": "twelve photographs and a small group of players.",
     "steps": [
-      "Lay the twelve pictures out face up where everyone can see them.",
+      "Place the twelve pictures face up where everyone can see them.",
       "In silence, take turns to remove one picture. Put it face up on a discard pile to one side.",
       "Once in the whole game, instead of removing a picture, you may rescue one from the discard pile and put it back.",
       "Stop when five pictures are left.",
@@ -418,7 +418,7 @@ window.CONVIVIAL_GAMES = [
     "intro": "A slow memory game. Turn over two pictures and find a connection between them.",
     "need": "twenty to thirty photographs and two to four players.",
     "steps": [
-      "Shuffle the pictures and lay them all face down in rows.",
+      "Shuffle the pictures and place them all face down in rows.",
       "On your turn, turn over any two pictures so that everyone can see them.",
       "If you can point to a connection between them and the other players agree, keep the pair and take another turn.",
       "If you can't, turn both pictures face down again in the same places. Everyone tries to remember where they were.",
@@ -442,7 +442,7 @@ window.CONVIVIAL_GAMES = [
     "intro": "Build a line of pictures together when you can only see the last one. Then uncover the whole line.",
     "need": "a small pile of photographs for each player, a long table, and some sheets of paper to cover the pictures.",
     "steps": [
-      "One player lays down a picture to begin the line.",
+      "One player places a picture on the table to begin the line.",
       "The next player looks at it and places one of their own pictures beside it, one that seems to follow on.",
       "Cover the first picture with a sheet of paper, so that only the newest picture can be seen.",
       "Keep going. Each player only ever sees the last picture in the line before adding theirs. Cover each picture once the next one is down.",
@@ -468,11 +468,11 @@ window.CONVIVIAL_GAMES = [
     "intro": "Four pictures. Which one doesn't belong? Everyone can be right.",
     "need": "a pile of photographs and a group of players.",
     "steps": [
-      "Lay four pictures face up in the middle.",
+      "Place four pictures face up in the middle.",
       "Look at them in silence for a moment.",
       "On a count of three, everyone points at the picture they think is the odd one out.",
       "Take turns to say why you chose it. Point to something you can see.",
-      "Now look for a reason why each of the four could be the odd one out. When you have found all four, lay down four new pictures."
+      "Now look for a reason why each of the four could be the odd one out. When you have found all four, place four new pictures in the middle."
     ],
     "tip": "A good warm-up before In Tune.",
     "players": {
@@ -492,10 +492,10 @@ window.CONVIVIAL_GAMES = [
     "need": "a pile of photographs and three or more players.",
     "steps": [
       "Deal eight pictures to each player. Keep them hidden from the others.",
-      "One player is the Questioner. They lay one of their pictures face up in the middle. This picture is the question.",
+      "One player is the Questioner. They place one of their pictures face up in the middle. This picture is the question.",
       "Everyone else looks at it in silence and chooses a picture from their hand that answers it. Keep your answer hidden.",
       "The Questioner now says out loud the question they think the picture is asking.",
-      "If your picture still answers that question, lay it face up beside the question and say briefly how it answers it. If not, keep it back.",
+      "If your picture still answers that question, place it face up beside the question and say briefly how it answers it. If not, keep it back.",
       "Then the players who kept their picture back show it, and say what question they thought the first picture was asking.",
       "The Questioner chooses the answer that surprised them most. That player becomes the next Questioner.",
       "The game ends when the pictures run out, or when nobody can find an answer."
@@ -520,7 +520,7 @@ window.CONVIVIAL_GAMES = [
       "Deal six pictures to each player. Keep them hidden from the others.",
       "One player is the Storyteller. They choose one of their pictures and say a word or a short phrase about it out loud. It can be a feeling, a sound, a line from a song, a single word.",
       "Every other player secretly chooses the picture from their own hand that best fits the Storyteller's words, and passes it face down to the Storyteller.",
-      "The Storyteller shuffles these pictures with their own and lays them all out face up.",
+      "The Storyteller shuffles these pictures with their own and places them all face up.",
       "Everyone except the Storyteller points to the picture they think was the original, all at the same moment.",
       "The Storyteller shows which one it was. Then each player says which picture was theirs.",
       "Everyone takes a new picture from the pile to replace the one they played, and the next player becomes the Storyteller."
