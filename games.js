@@ -23,14 +23,14 @@ window.CONVIVIAL_GAMES = [
     "intro": "One player keeps a secret. Everyone else works out, without being told, what makes some pictures fit and others not.",
     "need": "a pile of photographs, and at least four players (one keeper of the secret, and three or more others).",
     "steps": [
-      "One player is the Keeper. The Keeper thinks of a secret rule about what makes a picture fit. They would need to have a good understanding of the pictures in the pile. For example, \"someone is looking at something,\" or \"there are no people in it.\" The Keeper tells no one.",
+      "One player is the Keeper. The Keeper thinks of a secret rule about what makes a picture fit. They’ll need a good understanding of the pictures in the pile. For example, \"someone is looking at something,\" or \"there are no people in it.\" The Keeper tells no one.",
       "To start you off, the Keeper places two pictures on the table: one that fits (the “Yes” column) and one that does not (the “No” column).",
       "The other players take turns to draw an image. The Keeper gives a thumbs up if it fits the secret rule, or a thumbs down if it does not. Images are placed in the correct column.",
       "Watch the two columns grow. Choose a picture to test an idea about what the rule might be.",
       "Important: Don’t guess the rule out loud. The Keeper never tells you and it stays a secret.",
-      "The game ends when three pictures in a row get a thumbs up, each one placed by a different player. That means you have all found the feeling of the rule at the same time. Stop there."
+      "The game ends when three pictures in a row get a thumbs up, each one placed by a different player. That means you’ve all found the feeling of the rule at the same time. Stop there."
     ],
-    "tip": "With more players it is easier to end. With only four, all three of you have to be in tune at once.",
+    "tip": "With more players it’s easier to end. With only four, all three of you have to be in tune at once.",
     "players": {
       "min": 4,
       "max": 0,
@@ -49,10 +49,10 @@ window.CONVIVIAL_GAMES = [
     "steps": [
       "To start, each player takes one picture from the pile. Remember which one it is. For now, it’s yours to hold.",
       "You may only ever hold one picture at a time. No hoarding.",
-      "Whenever you like, put your picture back in the pile and take a different one. When you put yours back, do not watch who picks it up next.",
+      "Whenever you like, put your picture back in the pile and take a different one. When you put yours back, don’t watch who picks it up next.",
       "Keep doing this for as long as the game lasts. Swap often, or hold on to one you love for a while. That choice is yours.",
       "Letting a loved picture go, when another one in the pile is tempting you, is part of the game.",
-      "At the end, everyone stops and holds the one picture in their hand. Look for the picture you took at the very start. See where it has ended up, and who is holding it now. You will never know how far it travelled to get there, and that is fine."
+      "At the end, everyone stops and holds the one picture in their hand. Look for the picture you took at the very start. See where it’s ended up, and who’s holding it now. You’ll never know how far it travelled to get there, and that’s fine."
     ],
     "tip": "",
     "players": {
@@ -73,11 +73,11 @@ window.CONVIVIAL_GAMES = [
     "steps": [
       "First, choose your space. A tabletop makes a small world you can all see at once. The floor makes a big world you can walk around.",
       "Place one picture to begin. This is the middle of your world. It means \"here.\"",
-      "Take turns. Each new picture must be placed next to, or near, a picture that is already down.",
+      "Take turns. Each new picture must be placed next to, or near, a picture that’s already down.",
       "You decide what each picture means as you place it. It can be a location, or a view, or a feeling, or a sign. It can be near or far. There are no wrong meanings.",
-      "Before you place a picture, look at what the others have put down, and let yours answer theirs. You are all building one world, so work it out together as you go.",
-      "Do not decide the size at the start. Let the world show you what it is. It might turn out to be a few rooms, a town, or a whole planet.",
-      "The finished world is not really the point. The talking and deciding you do while building it is the game. When you are done, look at it, take a photo of it if you like, and let it go."
+      "Before you place a picture, look at what the others have put down, and let yours answer theirs. You’re all building one world, so work it out together as you go.",
+      "Don’t decide the size at the start. Let the world show you what it is. It might turn out to be a few rooms, a town, or a whole planet.",
+      "The finished world isn’t really the point. The talking and deciding you do while building it is the game. When you’re done, look at it, take a photo of it if you like, and let it go."
     ],
     "tip": "",
     "players": {
@@ -97,13 +97,13 @@ window.CONVIVIAL_GAMES = [
     "intro": "You find one picture that seems right for the person beside you, and give it to them. Your reason is always something you can see in the picture itself.",
     "need": "a pile of photographs, and a group of players sitting in a circle.",
     "steps": [
-      "Sit in a circle. You will give a picture to the person on your left.",
+      "Sit in a circle. You’ll give a picture to the person on your left.",
       "Look through the pictures. Find the one you want to give to that person. Choose it just for them.",
       "Give it to them. As you hand it over, point to a specific part of the picture: a colour, a shape, a face, a small thing in the corner. That part is your reason.",
-      "Your reason is always about something in the picture and never about the person. You are saying, \"I saw this and I am giving it to you.\"",
-      "You do not need to explain in words. Choosing the picture and pointing to the part says it for you.",
+      "Your reason is always about something in the picture and never about the person. You’re saying, \"I saw this and I’m giving it to you.\"",
+      "You don’t need to explain in words. Choosing the picture and pointing to the part says it for you.",
       "Everyone gives one gift and the group makes sure everyone has received theirs.",
-      "Each gift is given once. It stays with the person who received it. There is no swapping it back.",
+      "Each gift is given once. It stays with the person who received it. There’s no swapping it back.",
       "It’s up to you whether or not you want to share how you feel about your gift."
     ],
     "tip": "Play it as the session begins, while people are sitting down.",
@@ -121,16 +121,16 @@ window.CONVIVIAL_GAMES = [
   {
     "id": "the-oracle",
     "title": "The Oracle",
-    "intro": "You each think of a question. Your partner draws a picture for you before they know what you are asking. Then you read the picture as its answer.",
+    "intro": "You each think of a question. Your partner draws a picture for you before they know what you’re asking. Then you read the picture as its answer.",
     "need": "a pile of photographs and players in pairs.",
     "steps": [
       "Find a partner.",
-      "Each of you think of a question, a worry, or something you have not decided. Choose something you are happy to say out loud, like an everyday choice. Keep private things for another time.",
-      "At the same time, and without knowing the other's question, each of you draws one picture from the deck and hands it to your partner. The picture is chosen before either of you has revealed your question.",
+      "Each of you think of a question, a worry, or something you haven’t decided. Choose something you’re happy to say out loud, like an everyday choice. Keep private things for another time.",
+      "At the same time, and without knowing the other’s question, each of you draws one picture from the deck and hands it to your partner. The picture is chosen before either of you has revealed your question.",
       "Now each of you say your question out loud.",
-      "Look at the picture you were given as if it holds the answer. Take your time. The picture knew nothing about your question, so whatever answer you find, you are the one bringing it.",
+      "Look at the picture you were given as if it holds the answer. Take your time. The picture knew nothing about your question, so whatever answer you find, you’re the one bringing it.",
       "Tell your partner what you find. They can look at your picture too, and help you notice something you missed.",
-      "Sometimes the picture seems to help a lot, and sometimes it seems to hold back. Sometimes your picture seems to fit your partner's question better than your own. All of that is part of the game."
+      "Sometimes the picture seems to help a lot, and sometimes it seems to hold back. Sometimes your picture seems to fit your partner’s question better than your own. All of that is part of the game."
     ],
     "tip": "With an odd number, make one group of three. Each person draws a picture for the person on their left.",
     "players": {
@@ -152,9 +152,9 @@ window.CONVIVIAL_GAMES = [
       "Each player starts with their own small pile of photographs. Keep another pile face down in the middle.",
       "Draw one photograph from the middle and place it on the table to begin the domino.",
       "Take turns choosing a photograph from your own pile and placing it next to either end of the chain. Choose one you feel connects to the picture beside it.",
-      "Don't explain your choice. The whole game is played in silence.",
-      "If you can't find a photograph in your pile that you think fits, draw one from the middle pile, add it to your own, and skip your turn.",
-      "Keep going until everyone has placed all their photographs. Then look at the chain you have made together. You may see connections no one intended."
+      "Don’t explain your choice. The whole game is played in silence.",
+      "If you can’t find a photograph in your pile that you think fits, draw one from the middle pile, add it to your own, and skip your turn.",
+      "Keep going until everyone has placed all their photographs. Then look at the chain you’ve made together. You may see connections no one intended."
     ],
     "tip": "",
     "players": {
@@ -198,7 +198,7 @@ window.CONVIVIAL_GAMES = [
     "need": "six to eight photographs placed face up in the middle, and a group of players.",
     "steps": [
       "Place the pictures face up where everyone can see them.",
-      "Take turns. Secretly choose one of the pictures. Try not to stare at it, or you will give it away.",
+      "Take turns. Secretly choose one of the pictures. Try not to stare at it, or you’ll give it away.",
       "Make the sound of your picture. Hum, tap, whistle, breathe, rustle, stamp. No words.",
       "Everyone else points at the picture they think you chose, all at the same moment.",
       "Show which one it was. If people pointed at different pictures, make the sound again and see if anyone changes their mind.",
@@ -224,10 +224,10 @@ window.CONVIVIAL_GAMES = [
     "steps": [
       "Choose a pair of words, for example quiet and loud, inside and outside, private and public. Place the two word cards a long way apart. They are the two ends of the line.",
       "Deal out the pictures so that each player has three or four. In silence, place your pictures along the line, wherever you feel they belong.",
-      "Once all the pictures are down, anyone may move any picture, including other people's. Move one picture at a time. If someone moves a picture and you disagree, you can move it back. If it keeps going back and forth, stop and look at why the other person keeps moving it.",
+      "Once all the pictures are down, anyone may move any picture, including other people’s. Move one picture at a time. If someone moves a picture and you disagree, you can move it back. If it keeps going back and forth, stop and look at why the other person keeps moving it.",
       "The game ends when the line has been still for as long as it takes everyone to breathe in and out ten times. Pay attention to the picture that ends up in the middle."
     ],
-    "tip": "The words work best when they are not about what’s in the pictures. A photograph of a beach can be loud or quiet, private or public.",
+    "tip": "The words work best when they’re not about what’s in the pictures. A photograph of a beach can be loud or quiet, private or public.",
     "players": {
       "min": 3,
       "max": 0,
@@ -250,7 +250,7 @@ window.CONVIVIAL_GAMES = [
       "Place the pictures face up where everyone can see them.",
       "Take turns. Secretly choose a picture and make a shape with your body of something in it. Use as much or as little of your body as you like.",
       "Hold still, like a photograph.",
-      "Everyone else points at the picture they think you are referencing with your pose.",
+      "Everyone else points at the picture they think you’re referencing with your pose.",
       "Then everyone looks closely at the thing you copied. How do you see it differently now that it’s also reflected in someone’s body?"
     ],
     "tip": "Hands often say more than faces.",
@@ -298,7 +298,7 @@ window.CONVIVIAL_GAMES = [
     "need": "a pile of photographs, a table, and a small group of players. You can also play on your own.",
     "steps": [
       "Place one picture to start the grid. It can go anywhere in the square.",
-      "Take turns to add a picture next to one that is already down. Pictures touch along their sides, never at the corners.",
+      "Take turns to add a picture next to one that’s already down. Pictures touch along their sides, never at the corners.",
       "Each new picture must connect to every picture it touches. The connection can be anything you can see: a colour, a shape, a line that carries on across the edge, the same kind of picture, the same light.",
       "A corner picture touches two others, an edge picture touches three, and the middle picture touches four. The middle is the hardest place to fill, so you may want to leave it until last.",
       "If a picture stops fitting when its new neighbours arrive, you can swap it for another one from the pile.",
@@ -346,9 +346,9 @@ window.CONVIVIAL_GAMES = [
     "intro": "A fast game for two players, with a winner. Spot a connection between two pictures before the other player does.",
     "need": "forty photographs, two players, and a third person to be the Judge if you can find one. A timer helps.",
     "steps": [
-      "Shuffle the pictures and deal twenty to each player. Hold your pictures face down in a pile. Don't look at them. Take turns to turn over your top picture and put it face up on a pile in front of you. Each player builds their own face-up pile.",
+      "Shuffle the pictures and deal twenty to each player. Hold your pictures face down in a pile. Don’t look at them. Take turns to turn over your top picture and put it face up on a pile in front of you. Each player builds their own face-up pile.",
       "As soon as you see a connection between the two pictures on top of the face-up piles, shout \"Snap!\" and name it: \"both blue\", \"both looking left\", \"two circles\".",
-      "If the other player agrees, you win both face-up piles. Put them at the bottom of your face-down pile. If they don't agree, the Judge decides. With no Judge, the piles stay where they are and play carries on. You can't name the same kind of connection twice in a row. If the last Snap was about colour, the next one has to be about something else: a shape, a gesture, the weather, the time of day.",
+      "If the other player agrees, you win both face-up piles. Put them at the bottom of your face-down pile. If they don’t agree, the Judge decides. With no Judge, the piles stay where they are and play carries on. You can’t name the same kind of connection twice in a row. If the last Snap was about colour, the next one has to be about something else: a shape, a gesture, the weather, the time of day.",
       "The game ends when one player holds all the pictures, or when the timer runs out. Then the player holding more pictures wins."
     ],
     "tip": "The game works best when neither player knows which picture comes next. No peeking at your own pile. At a table with an odd number, the person left over is the Judge. This version of Snap, played with photographs, was introduced to us by the artist Anna Lucas, who plays it with her own archive of images.",
@@ -370,13 +370,13 @@ window.CONVIVIAL_GAMES = [
     "intro": "A game for two players. Take turns to make pairs of pictures that work together.",
     "need": "twenty photographs and two players.",
     "steps": [
-      "Deal ten pictures each. Hold them so that you can see them and your partner can't.",
+      "Deal ten pictures each. Hold them so that you can see them and your partner can’t.",
       "Player one places a picture on the table.",
       "Player two looks through their pictures for one to pair with it, and places it beside the first. Player two chooses which side it goes on, left or right.",
       "Look at the pair together. Try swapping the two pictures over before you decide. A pair can change a lot when the pictures change places.",
       "Does it work? You both have to agree. If you do, the pair stays on the table. If not, player two can try another picture, or pass.",
       "Now swap roles. Player two places a picture on the table and player one tries to make the pair.",
-      "The game ends when neither player can make a pair the other accepts. Then look along the row of pairs you have made."
+      "The game ends when neither player can make a pair the other accepts. Then look along the row of pairs you’ve made."
     ],
     "tip": "What makes a pair \"work\" is up to you. Deciding it together is the game. With three players, the third decides whether a pair works when the other two can’t agree.",
     "players": {
@@ -422,9 +422,9 @@ window.CONVIVIAL_GAMES = [
       "Shuffle the pictures and place them all face down in rows.",
       "On your turn, turn over any two pictures so that everyone can see them.",
       "If you can point to a connection between them and the other players agree, keep the pair and take another turn.",
-      "If you can't, turn both pictures face down again in the same places. Everyone tries to remember where they were.",
-      "Remembering helps. A picture you saw three turns ago might connect to the one you have just turned over.",
-      "The game ends when all the pictures have been paired, or when the ones left on the table won't pair with anything."
+      "If you can’t, turn both pictures face down again in the same places. Everyone tries to remember where they were.",
+      "Remembering helps. A picture you saw three turns ago might connect to the one you’ve just turned over.",
+      "The game ends when all the pictures have been paired, or when the ones left on the table won’t pair with anything."
     ],
     "tip": "Play Snap and Pelmanism one after the other. Does fast looking find different connections from slow looking?",
     "players": {
@@ -466,14 +466,14 @@ window.CONVIVIAL_GAMES = [
   {
     "id": "odd-one-out",
     "title": "Odd One Out",
-    "intro": "Four pictures. Which one doesn't belong? Everyone can be right.",
+    "intro": "Four pictures. Which one doesn’t belong? Everyone can be right.",
     "need": "a pile of photographs and a group of players.",
     "steps": [
       "Place four pictures face up in the middle.",
       "Look at them in silence for a moment.",
       "On a count of three, everyone points at the picture they think is the odd one out.",
       "Take turns to say why you chose it. Point to something you can see.",
-      "Now look for a reason why each of the four could be the odd one out. When you have found all four, place four new pictures in the middle."
+      "Now look for a reason why each of the four could be the odd one out. When you’ve found all four, place four new pictures in the middle."
     ],
     "tip": "A good warm-up before In Tune.",
     "players": {
@@ -520,13 +520,13 @@ window.CONVIVIAL_GAMES = [
     "steps": [
       "Deal six pictures to each player. Keep them hidden from the others.",
       "One player is the Storyteller. They choose one of their pictures and say a word or a short phrase about it out loud. It can be a feeling, a sound, a line from a song, a single word.",
-      "Every other player secretly chooses the picture from their own hand that best fits the Storyteller's words, and passes it face down to the Storyteller.",
+      "Every other player secretly chooses the picture from their own hand that best fits the Storyteller’s words, and passes it face down to the Storyteller.",
       "The Storyteller shuffles these pictures with their own and places them all face up.",
       "Everyone except the Storyteller points to the picture they think was the original, all at the same moment.",
       "The Storyteller shows which one it was. Then each player says which picture was theirs.",
       "Everyone takes a new picture from the pile to replace the one they played, and the next player becomes the Storyteller."
     ],
-    "tip": "If the words are too obvious, the game is too easy. If they are too strange, it becomes impossible. Look for something in between. This game borrows from Dixit, a card game by Jean-Louis Roubira.",
+    "tip": "If the words are too obvious, the game is too easy. If they’re too strange, it becomes impossible. Look for something in between. This game borrows from Dixit, a card game by Jean-Louis Roubira.",
     "players": {
       "min": 3,
       "max": 6,
