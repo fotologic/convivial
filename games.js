@@ -11,6 +11,7 @@
   opening                   : true for For You, played as the session begins, also kept out of the draw
 
   materials                 : what a game needs besides photographs and players
+  titles                    : true for Working Title, which shows a button to reveal the titles in titles.js
   space                     : room the game needs, where a table is not enough
 
   CONVIVIAL_TWISTS, at the end of this file, are optional extra rules dealt with a game.
@@ -192,37 +193,38 @@ window.CONVIVIAL_GAMES = [
     ]
   },
   {
-    "id": "soundtrack",
-    "title": "Soundtrack",
-    "intro": "Make the sound of a picture. The others find which one it is.",
-    "need": "six to eight photographs placed face up in the middle, and a group of players.",
+    "id": "working-title",
+    "title": "Working Title",
+    "intro": "Make a sequence of twelve pictures to suit a title. Then the title changes, and the pictures don’t.",
+    "need": "about forty photographs, and a phone, tablet or board to show you the titles. Find this game at fotologic.github.io/convivial.",
     "steps": [
-      "Place the pictures face up where everyone can see them.",
-      "Take turns. Secretly choose one of the pictures. Try not to stare at it, or you’ll give it away.",
-      "Make the sound of your picture. Hum, tap, whistle, breathe, rustle, stamp. No words.",
-      "Everyone else points at the picture they think you chose, all at the same moment.",
-      "Show which one it was. If people pointed at different pictures, make the sound again and see if anyone changes their mind.",
-      "A picture can be very quiet. You may choose to make very little sound at all, and let the others decide which picture is the quiet one.",
-      "When everyone has had a turn, swap in new pictures and go again."
+      "Deal eight pictures to each player. Press the button on the website to reveal your title.",
+      "Talk about what the title might mean. Then take turns to add a picture from your hand, until you have twelve. Try not to illustrate the title too exactly.",
+      "Arrange the twelve pictures in an order that everyone agrees on.",
+      "Now press the button again. This is your new title, and the old one is gone.",
+      "Don’t move anything. Look through the sequence again, slowly, from beginning to end. What is it about now?"
     ],
-    "tip": "Pictures without people in them are often the most surprising to try.",
+    "tip": "With several tables, show the same titles to everyone on the board. Then walk round and see what each table made of them.",
     "players": {
-      "min": 3,
-      "max": 0,
+      "min": 2,
+      "max": 5,
       "pairs": false
     },
-    "minutes": 10,
-    "talk": "none",
+    "minutes": 20,
+    "talk": "lots",
     "closing": false,
-    "materials": []
+    "titles": true,
+    "materials": [
+      "A phone, tablet or board to show the titles"
+    ]
   },
   {
     "id": "settle",
     "title": "Settle",
     "intro": "Together you arrange a line of pictures, in silence, between two opposite words. The game ends when the line settles and nobody wants to move anything.",
-    "need": "a pile of photographs, two cards with a pair of opposite words written on them, and a long table or a stretch of floor.",
+    "need": "a pile of photographs, the printed word cards, and a long table or a stretch of floor.",
     "steps": [
-      "Choose a pair of words, for example quiet and loud, inside and outside, private and public. Place the two word cards a long way apart. They are the two ends of the line.",
+      "Choose a pair of words from the printed cards, such as quiet and loud, inside and outside, or private and public. Place the two word cards a long way apart. They are the two ends of the line.",
       "Deal out the pictures so that each player has three or four. In silence, place your pictures along the line, wherever you feel they belong.",
       "Once all the pictures are down, anyone may move any picture, including other people’s. Move one picture at a time. If someone moves a picture and you disagree, you can move it back. If it keeps going back and forth, stop and look at why the other person keeps moving it.",
       "The game ends when the line has been still for as long as it takes everyone to breathe in and out ten times. Pay attention to the picture that ends up in the middle."

@@ -144,6 +144,10 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap
 .twist { border: 2px dashed var(--accent); border-radius: var(--radius); padding: 0.55em 0.8em; margin: 0 0 1em; font-size: 0.92em; }
 .twist .label { color: var(--accent); margin-right: 0.3em; }
 .gamecard.closing .twist { border-color: var(--accent-ink); }
+.titlebox { margin: 1.2em 0 0; }
+.titlebox .label { display: block; }
+.bigtitle { font-family: var(--display); font-size: 1.9em; line-height: 1.15; margin: 0.1em 0 0.5em; animation: tuck 360ms cubic-bezier(.2,.8,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .bigtitle { animation: none; } }
 .bookends { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 10px; }
 .twistgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; margin-bottom: 1em; }
 .twistgrid > div { border: 1.5px dashed #2B45C2; border-radius: 6px; padding: 0.8em 1em; min-height: 6em; }
@@ -317,6 +321,7 @@ html.playful .fan span { border-top: 9px solid var(--c); }
 <footer class="sitefoot noprint"><div class="wrap"><a href="#about">About Convivial</a><span>·</span><a href="https://www.photopedagogy.com/" target="_blank" rel="noopener"><b>PHOTO</b>PEDAGOGY</a><span class="modes" role="group" aria-label="Colours"><span>Colours</span><button type="button" data-mode="playful">Playful</button><button type="button" data-mode="plain">Plain</button></span></div></footer>
 
 <script src="games.js"></script>
+<script src="titles.js"></script>
 <script>
 (function () {
   var ALL = window.CONVIVIAL_GAMES || [];
@@ -355,6 +360,24 @@ html.playful .fan span { border-top: 9px solid var(--c); }
   function pickTwist(g) {
     var pool = twistsFor(g).filter(function (t) { return t !== twist; });
     twist = pool.length ? pool[Math.floor(Math.random() * pool.length)] : null; twistFor = g.id;
+  }
+  /* Working Title: two titles drawn at random, the second replacing the first. Every title is used once before any repeats. */
+  var TITLES = window.CONVIVIAL_TITLES || [];
+  var shown = [], titleBag = [];
+  try { titleBag = JSON.parse(localStorage.getItem('convivial-titles') || '[]').filter(function (t) { return TITLES.indexOf(t) >= 0; }); } catch (e) { titleBag = []; }
+  function nextTitle() {
+    if (!titleBag.length) titleBag = shuffled(TITLES).filter(function (t) { return shown.indexOf(t) < 0; });
+    var t = titleBag.shift();
+    try { localStorage.setItem('convivial-titles', JSON.stringify(titleBag)); } catch (e) {}
+    return t;
+  }
+  function titleHTML(g) {
+    if (!g.titles || !TITLES.length) return '';
+    var n = shown.length;
+    return '<div class="titlebox" aria-live="polite">' +
+      (n ? '<span class="label">' + (n > 1 ? 'Your new title' : 'Your title') + '</span><p class="bigtitle">' + esc(shown[n - 1]) + '</p>' : '') +
+      (n < 2 ? '<button class="btn btn-primary" type="button" data-act="title">' + (n ? 'Replace the title' : 'Reveal a title') + '</button>'
+             : '<button class="textbtn" type="button" data-act="title-reset">Start again</button>') + '</div>';
   }
   var SIZES = [2, 3, 4, 5, 6, 7];
   var view = document.getElementById('view');
@@ -462,7 +485,7 @@ html.playful .fan span { border-top: 9px solid var(--c); }
             '<h1 id="gt">' + esc(g.title) + '</h1>' +
             '<div class="meta">' + meta + '</div>' + tw +
             '<p class="intro">' + esc(g.intro) + '</p>' +
-            '<p class="need"><b>You need:</b> ' + esc(g.need) + '</p>' +
+            '<p class="need"><b>You need:</b> ' + esc(g.need) + '</p>' + titleHTML(g) +
             (g.tip ? '<p class="tip tip-wide"><b>Tip:</b> ' + esc(g.tip) + '</p>' : '') +
           '</div>' +
           '<div>' +
@@ -831,11 +854,17 @@ html.playful .fan span { border-top: 9px solid var(--c); }
       return;
     }
     var act = b.getAttribute('data-act');
-    if (act === 'deal') { twist = null; var id = deal(b.getAttribute('data-from')); if (id) go('#g-' + id); }
+    if (act === 'deal') { twist = null; shown = []; var id = deal(b.getAttribute('data-from')); if (id) go('#g-' + id); }
     else if (act === 'twist' || act === 'untwist') {
       if (act === 'twist') pickTwist(byId(b.getAttribute('data-g'))); else twist = null;
       var y = window.scrollY; render(); window.scrollTo(0, y);
       var gc = view.querySelector('.gamecard'); if (gc) gc.classList.remove('dealt');
+    }
+    else if (act === 'title' || act === 'title-reset') {
+      if (act === 'title') shown.push(nextTitle()); else shown = [];
+      var ty = window.scrollY; render(); window.scrollTo(0, ty);
+      var tc = view.querySelector('.gamecard'); if (tc) tc.classList.remove('dealt');
+      var tb = view.querySelector('.titlebox button'); if (tb) tb.focus({ preventScroll: true });
     }
     else if (act === 'room-begin') { room.opening = true; render(); }
     else if (act === 'tables-minus') { if (room.tables.length > 1) room.tables.pop(); saveRoom(); render(); }
