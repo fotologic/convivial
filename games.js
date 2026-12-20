@@ -196,7 +196,7 @@ window.CONVIVIAL_GAMES = [
     "id": "working-title",
     "title": "Working Title",
     "intro": "Make a sequence of twelve pictures to suit a title. Then the title changes, and the pictures don’t.",
-    "need": "about forty photographs, and the titles at fotologic.github.io/convivial. One screen is enough for a whole room.",
+    "need": "about forty photographs, and the titles at convivial.photopedagogy.com. One screen is enough for a whole room.",
     "steps": [
       "Deal eight pictures to each player. Ask the person running the session for a title, or reveal one yourselves on the website.",
       "Talk about what the title might mean. Then take turns to add a picture from your hand, until you have twelve.",
