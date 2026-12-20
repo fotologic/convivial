@@ -275,9 +275,9 @@ window.CONVIVIAL_GAMES = [
       "Take turns. Choose an edge of the picture and add what you think was just outside it. You can draw it, write a single word, or place another photograph against the edge.",
       "Let what you add answer what the others have added. The space around the picture should become one place.",
       "Keep going until the picture is surrounded.",
-      "Then cover everything except the photograph in the middle, and look at it again on its own."
+      "Now take away the photograph in the middle. Look at the place you’ve made around it. What would someone else think was there?"
     ],
-    "tip": "",
+    "tip": "When you’ve looked for long enough, put the photograph back. Does it seem different now?",
     "players": {
       "min": 2,
       "max": 6,
