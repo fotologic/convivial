@@ -417,12 +417,13 @@ window.CONVIVIAL_GAMES = [
     "id": "pelmanism",
     "title": "Pelmanism",
     "intro": "A slow memory game. Turn over two pictures and find a connection between them.",
-    "need": "twenty to thirty photographs and two to four players.",
+    "need": "thirty to forty photographs (an even number), a large clear table, and two to four players.",
     "steps": [
       "Shuffle the pictures and place them all face down in rows.",
       "On your turn, turn over any two pictures so that everyone can see them.",
-      "If you can point to a connection between them and the other players agree, keep the pair and take another turn.",
-      "If you can’t, turn both pictures face down again in the same places. Everyone tries to remember where they were.",
+      "Look for an imaginative connection between them, and show the others what you mean. “They’re both rectangular” won’t do.",
+      "Expect to be challenged, then take a vote. If most of you agree that the connection is convincing and imaginative, keep the pair and take another turn.",
+      "If not, turn both pictures face down again in the same places. Everyone tries to remember where they were.",
       "Remembering helps. A picture you saw three turns ago might connect to the one you’ve just turned over.",
       "The game ends when all the pictures have been paired, or when the ones left on the table won’t pair with anything."
     ],
@@ -432,8 +433,8 @@ window.CONVIVIAL_GAMES = [
       "max": 4,
       "pairs": false
     },
-    "minutes": 15,
-    "talk": "little",
+    "minutes": 20,
+    "talk": "lots",
     "closing": false,
     "materials": []
   },
