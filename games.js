@@ -319,23 +319,24 @@ window.CONVIVIAL_GAMES = [
     "id": "the-missing-middle",
     "title": "The Missing Middle",
     "intro": "A grid of nine pictures has lost its centre. Find a picture that belongs there.",
-    "need": "a grid of nine pictures, three by three.",
+    "need": "a pile of photographs, a table, and a small group of players.",
     "steps": [
-      "Take the middle picture out of the grid and put it face down to one side.",
-      "Everyone looks through the pile for a picture that could fill the empty space. It has to connect to all four pictures around it.",
-      "Place your possible pictures face up beside the grid.",
-      "Try each one in the middle, one at a time. Look at all four joins each time.",
-      "Decide together which one stays.",
-      "Now turn over the picture that was there before. Is it still the best one?"
+      "One player makes a grid of nine pictures, three by three, with all the pictures face down. Nobody looks at them.",
+      "Take out the middle picture, still face down, and put it to one side.",
+      "Deal five pictures to each player. This is your hand. Then turn over the eight pictures in the grid.",
+      "Take turns to choose a picture from your hand and place it in the missing middle. Look at the four pictures it touches. Talk briefly about whether it works.",
+      "Take your picture back and keep it apart from the rest of your hand. Now it is the next player’s turn.",
+      "When everyone has had a go, look at all the chosen pictures together. Decide which one fits best, and place it in the middle.",
+      "Now turn over the original picture. Is it better than your best?"
     ],
-    "tip": "Sometimes no picture fits all four sides. Then you have to decide which side matters most.",
+    "tip": "Sometimes nothing in your hand fits all four sides. Then you have to decide which side matters most.",
     "players": {
       "min": 2,
       "max": 6,
       "pairs": false
     },
-    "minutes": 10,
-    "talk": "little",
+    "minutes": 15,
+    "talk": "lots",
     "closing": false,
     "materials": []
   },
