@@ -196,12 +196,12 @@ window.CONVIVIAL_GAMES = [
     "id": "working-title",
     "title": "Working Title",
     "intro": "Make a sequence of twelve pictures to suit a title. Then the title changes, and the pictures don’t.",
-    "need": "about forty photographs, and a phone, tablet or board to show you the titles. Find this game at fotologic.github.io/convivial.",
+    "need": "about forty photographs, and the titles at fotologic.github.io/convivial. One screen is enough for a whole room.",
     "steps": [
-      "Deal eight pictures to each player. Press the button on the website to reveal your title.",
-      "Talk about what the title might mean. Then take turns to add a picture from your hand, until you have twelve. Try not to illustrate the title too exactly.",
+      "Deal eight pictures to each player. Ask the person running the session for a title, or reveal one yourselves on the website.",
+      "Talk about what the title might mean. Then take turns to add a picture from your hand, until you have twelve.",
       "Arrange the twelve pictures in an order that everyone agrees on.",
-      "Now press the button again. This is your new title, and the old one is gone.",
+      "When you’re ready, ask for another title or reveal one. This is your new title, and the old one is gone.",
       "Don’t move anything. Look through the sequence again, slowly, from beginning to end. What is it about now?"
     ],
     "tip": "With several tables, show the same titles to everyone on the board. Then walk round and see what each table made of them.",
@@ -215,7 +215,7 @@ window.CONVIVIAL_GAMES = [
     "closing": false,
     "titles": true,
     "materials": [
-      "A phone, tablet or board to show the titles"
+      "One phone, tablet or board to show the titles (one is enough for the room)"
     ]
   },
   {
