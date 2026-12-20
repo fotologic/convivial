@@ -331,7 +331,7 @@ window.CONVIVIAL_GAMES = [
     ],
     "tip": "Sometimes nothing in your hand fits all four sides. Then you have to decide which side matters most.",
     "players": {
-      "min": 2,
+      "min": 3,
       "max": 6,
       "pairs": false
     },
